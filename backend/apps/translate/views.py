@@ -9,6 +9,7 @@ from rest_framework import status
 # backend/.env 파일 로드
 # views.py 위치: backend/apps/translate/views.py
 # .parent.parent.parent = backend/
+# 개발용 환경 변수 로드
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 env_path = BASE_DIR / '.env'
 load_dotenv(env_path)
